@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(npx create-vite:*)",
+      "Bash(npx tailwindcss init:*)"
+    ]
+  }
+}
